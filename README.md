@@ -62,7 +62,7 @@ CP352005_68XXXXXXX-X/
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
 | :---: | :--- | :---: | :---: | :---: |
-| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟢 Completed | [ดูใบประกาศ](CERTIFICATE/) |
+| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | ⚪ Not Started | [ดูใบประกาศ](CERTIFICATE/) |
 
 *หมายเหตุสถานะ: 🟢 Completed (ส่งแล้ว) | 🟡 In Progress / Pending (กำลังดำเนินการ) | ⚪ Not Started (ยังไม่เริ่ม)*
 
